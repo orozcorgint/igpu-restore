@@ -9,6 +9,10 @@ included.
 The source photos are personal photos included with their owner's permission
 for demonstration only. Do not reuse them.
 
+**Start with example 02 (Miniature rescue)** if you want to see the project's
+potential at a glance: a 131 x 126 pixel thumbnail turned into a clean
+2096 x 2016 master.
+
 | # | Example | Input | Output | Preset / recipe | Time |
 |---|---|---|---|---|---|
 | 01 | [Portrait, standard photo](01-portrait-standard) | 1280 x 1024 JPEG (286 KB) | 5120 x 4096 PNG | `auto`: Real-ESRGAN 4x + CodeFormer w=0.9, blend 0.8 | 174 s |

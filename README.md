@@ -17,10 +17,16 @@ work on AMD integrated graphics without CUDA:
 It ships as a scriptable CLI with JSON output, a [SKILL.md](SKILL.md) for AI
 coding agents, and pinned, SHA-256-verified downloads of every tool and weight.
 
-![Standard portrait: original vs restored](examples/01-portrait-standard/before_after.jpg)
+### Showcase: miniature rescue (131 x 126 -> 2096 x 2016)
 
-More examples, including a 131 x 126 miniature rescue, are in
-[`examples/`](examples/README.md).
+![Miniature rescue: a 131 x 126 px BMP thumbnail restored to 2096 x 2016 px](examples/02-miniature-rescue/before_after.jpg)
+
+A 131 x 126 pixel BMP thumbnail restored with the `rescue` preset: chroma-only
+cleaning, two Real-ESRGAN passes on the GPU (16x) and CodeFormer face
+reconstruction, in 57 seconds on an AMD Radeon integrated GPU.
+
+More examples, including a full-size portrait and a conservative
+low-resolution case, are in [`examples/`](examples/README.md).
 
 ---
 
